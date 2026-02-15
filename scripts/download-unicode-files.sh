@@ -1,12 +1,19 @@
 #!/bin/sh
+#
+# Downloads Unicode data files for Neovim
+#
+# Usage: ./scripts/download-unicode-files.sh [TARGET_DIRECTORY] [URL_BASE]
+#
 
 set -e
+
 data_files="UnicodeData.txt CaseFolding.txt EastAsianWidth.txt"
 emoji_files="emoji-data.txt"
 files="'$data_files $emoji_files'"
 
 UNIDIR_DEFAULT=src/unicode
-DOWNLOAD_URL_BASE_DEFAULT='http://unicode.org/Public'
+# Use HTTPS for secure downloads
+DOWNLOAD_URL_BASE_DEFAULT='https://unicode.org/Public'
 
 if test "$1" = '--help' ; then
   echo 'Usage:'

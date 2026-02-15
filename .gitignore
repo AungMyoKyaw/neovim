@@ -85,3 +85,30 @@ tags
 /contrib/result-*
 
 CMakeUserPresets.json
+
+# Editor/IDE backup files
+*.bak
+*.orig
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test coverage
+*.lcov
+/coverage/
+
+# Profiling data
+*.profdata
+*.profraw
+gmon.out
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
